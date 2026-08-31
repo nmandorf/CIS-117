@@ -1,6 +1,6 @@
 # This is my first Python programming assignment
-# Author: write your name here
-# Date: write today's date here
+# Author: Noa Mandorf
+# Date: 08/31/2026
 
 name = input("What is your name? ")
 my_id = '{:08d}'.format(int(input("What is your id? ")))
